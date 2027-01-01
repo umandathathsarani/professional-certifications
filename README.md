@@ -12,11 +12,11 @@ This repository serves as a record of my continuous learning, technical skill de
 
 | No. | Certification | Completion Date | Certificate |
 |:---:|---|---|---|
-| 01 | Python | December 2026 | [View Certificate](Kaggle-Python-Certificate.png) |
-| 02 | Intro to Machine Learning | 13 December 2026 | [View Certificate](Kaggle-Intro-to-Machine-Learning-Certificate.png) |
-| 03 | Pandas | 14 December 2026 | [View Certificate](Kaggle-Pandas-Certificate.png) |
-| 04 | Intermediate Machine Learning | 14 December 2026 | [View Certificate](Kaggle-Intermediate-Machine-Learning-Certificate.png) |
-| 05 | Data Visualization | 15 December 2026 | [View Certificate](Kaggle-Data-Visualization-Certificate.png) |
+| 01 | Python | December 2026 | [View Certificate](<Kaggle Python Certificate.png>) |
+| 02 | Intro to Machine Learning | 13 December 2026 | [View Certificate](<Kaggle Intro to Machine Learning Certificate.png>) |
+| 03 | Pandas | 14 December 2026 | [View Certificate](<Kaggle Pandas Certificate.png>) |
+| 04 | Intermediate Machine Learning | 14 December 2026 | [View Certificate](<Kaggle Intermediate Machine Learning Certificate.png>) |
+| 05 | Data Visualization | 15 December 2026 | [View Certificate](<Kaggle Data Visualization.png>) |
 
 ### 2. IBM Certifications
 
@@ -24,7 +24,7 @@ This repository serves as a record of my continuous learning, technical skill de
 
 | No. | Certification | Completion Date | Certificate |
 |:---:|---|---|---|
-| 06 | IBM SkillsBuild Artificial Intelligence Certificate | 31 December 2026 | [View Certificate](IBM-SkillsBuild-Artificial-Intelligence-Certificate.pdf) |
+| 06 | IBM SkillsBuild Artificial Intelligence Certificate | 31 December 2026 | [View Certificate](<IBM SkillsBuild Artificial Intelligence Certificate.pdf>) |
 
 **Key Learning Areas:**
 - Responsible AI and Risk Management
