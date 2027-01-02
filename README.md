@@ -32,6 +32,14 @@ This repository serves as a record of my continuous learning, technical skill de
 - Human-AI Collaborative Planning
 - Enterprise AI Business Solutions
 
+### 3. NVIDIA Certifications
+
+**Issuing Organization:** [NVIDIA](https://www.nvidia.com/)
+
+| No. | Certification | Completion Date | Certificate |
+|:---:|---|---|---|
+| 07 | AI for All: From Basics to GenAI Practice | 1 January 2027 | [View Certificate](<NVIDIA AI for All From Basics  to GenAI Practice.pdf>) |
+
 ## Technical Skills Developed
 
 Through these learning programmes, I have developed and strengthened my knowledge in the following areas:
